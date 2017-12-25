@@ -16,6 +16,7 @@ CONFOPTS(openssl-1.1.0g): gcc --openssldir={prefix}/openssl/ssl zlib-dynamic sha
 MAKEOPTS(openssl-1.1.0g): -j 1
 PREFIX(openssl-1.1.0g): {prefix}/openssl
 
+CFLAGS(ruby-2.5.0-p0): PATH=/opt/rh/devtoolset-2/root/usr/bin:$PATH
 CONFOPTS(ruby-2.5.0-p0): --with-openssl-dir={prefix}/openssl --disable-install-doc
 
 [default]
